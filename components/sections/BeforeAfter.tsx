@@ -29,10 +29,10 @@ export function BeforeAfter() {
           </Reveal>
           <Reveal delay={0.2}>
             <BeforeAfterSlider
-              beforeSrc="/roofing-before-2.png"
-              afterSrc="/roofing-after-2.png"
-              beforeAlt="Aged shingle roof before replacement at sunset"
-              afterAlt="The same roof during tear-off as the crew strips old shingles"
+              beforeSrc="/roofing-after-2.png"
+              afterSrc="/roofing-before-2.png"
+              beforeAlt="Roof with torn and missing shingles before repair"
+              afterAlt="The same roof fully re-shingled and weatherproof after repair"
             />
           </Reveal>
         </div>
